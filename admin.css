@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.title {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #2b2d42, #d9822b); 
+  color: white;
+  margin: 20px auto;
+  max-width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.title h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.title p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.85);
+}

@@ -1,0 +1,220 @@
+
+
+.title {
+  text-align: center;
+  padding: 10px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #2b2d42, #d9822b); 
+  color: white;
+  margin: 40px auto;
+  max-width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  
+  box-sizing: border-box;
+}
+
+.title h1 {
+   
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.title p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.85);
+   
+}
+
+/* General */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fffaf3;
+  margin: 0;
+  
+  color: #333;
+  overflow-x: hidden;   /* prevent horizontal scroll */
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Profile */
+.profile-content {
+  text-align: left;
+}
+
+.aa {
+  text-align: center;
+}
+
+.avatar {
+  font-size: 60px;
+  color: #d9822b;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.profile hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* Payment History iframe container */
+.payment-frame {
+  flex: 3;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 0;
+  overflow: hidden; /* hide extra iframe scroll */
+}
+
+.payment-frame iframe {
+  width: 100%;
+  height: 550px;
+  border: none;
+  overflow-y: hidden;  /* stop double scroll */
+}
+
+/* Inside payment-history (userpayment.html) */
+
+/* Payment History Card */
+.payment-history {
+  flex: 3;
+  background: #fff;          /* White background */
+  border: 1px solid #ddd;    /* Light border */
+  border-radius: 12px;       /* Rounded corners */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Subtle shadow */
+  padding: 20px;
+  max-height: 510px;
+  overflow-y: auto;
+  margin-bottom: 5px;   /* reduced bottom space */
+}
+
+/* Section Header inside Payment History */
+.payment-history .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 10px 0;
+  border-bottom: 2px solid #eee;
+}
+
+/* Download All Button */
+.download-all {
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 1px solid #d9822b;  /* Border to match theme */
+  color: #d9822b;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.download-all:hover {
+  background: #d9822b;
+  color: #fff;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  padding: 25px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+thead th {
+  background: #f5f5f5;
+  position: sticky;
+  top: 42px; /* stay under header */
+  z-index: 5;
+}
+
+/* Status */
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.status.paid {
+  background: #28a745;
+}
+
+.status.pending {
+  background: #dc3545;
+}
+
+
+
+.summary {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  margin-top: -30px;   /* pushes it to the bottom */
+}
+
+.summary .box {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-size: 14px;
+}
+
+.summary .box.paid {
+  background: #eafbea;
+  color: #28a745;
+}
+
+.summary .box.pending {
+  background: #fdeaea;
+  color: #dc3545;
+}
+
+.summary .box.total {
+  background: #fff4e5;
+  color: #d9822b;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.profile {
+  flex: 1;
+  max-width: 300px;
+}
+/* Payment History Section Font */
+.payment-history,
+.payment-history * {
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  color: #222; /* darker for better readability */
+}

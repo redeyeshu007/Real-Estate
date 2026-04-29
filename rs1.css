@@ -1,0 +1,229 @@
+
+#head2{
+  text-align: center;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 30px;
+}
+#head2tagline{
+  text-align: center;
+  color: rgb(130, 121, 121);
+
+}
+.button-container {
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+  margin-top: 30px;
+}
+.hi{
+  
+    justify-self: left;
+}
+
+.block-button {
+  padding: 12px 24px;
+  font-size: 10px;
+  font-family: sans-serif;
+  border: 2px  #333;
+  background-color: #f4f4f4;
+  color: #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+.block-button:hover {
+  background-color: #1936a0; /* Rich purple */
+  color: white;
+  
+  transform: scale(1.05);
+}
+
+
+.property-section {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin: 30px;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Container */
+.property-card {
+    background: white;
+    border-radius: 12px;
+    width: 550px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Status Label */
+.status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #d9822b;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+/* Image Placeholder */
+.property-image {
+    height: 150px;
+    background: linear-gradient(to bottom, #ddd, #ccc);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.property-image::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* place holders icon */
+.placeholder-icon {
+    font-size: 2em;
+    opacity: 0.5;
+}
+
+/* location texts */
+.property-image .location {
+    position: absolute;
+    bottom: 5px;
+    left: 10px;
+    color: white;
+    font-size: 0.95em;
+    z-index: 1;
+}
+
+/* Cards */
+.property-content {
+    padding: 20px;
+}
+
+.property-content h3 {
+    margin: 0;
+    font-size: 1.3em;
+    color: #2b2d42;
+}
+
+.size {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.desc {
+    font-size: 0.9em;
+    color: #444;
+    margin-top: 5px;
+}
+
+/* Features */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.features span {
+    background: #f0f0f0;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8em;
+}
+
+/* Price & Button Row */
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.price {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #d9822b;
+    margin: 0;
+}
+
+.starting {
+    font-size: 0.8em;
+    color: #777;
+    margin: 0;
+}
+
+/* Button */
+.learn-btn {
+    background: #d9822b;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background 0.3s ease;
+}
+
+.learn-btn:hover {
+    background: #b66b20;
+}
+.property-image {
+    position: relative;
+    height: 200px; /* adjust height as needed */
+    overflow: hidden;
+    border-bottom: 1px solid #eee;
+}
+
+/* Make iframe fill the property image area */
+.property-image iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Dark gradient overlay for better text visibility */
+.property-image::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* Location label */
+.property-image .location {
+    position: absolute;
+    bottom: 8px;
+    left: 12px;
+    color: white;
+    font-size: 0.95em;
+    font-weight: bold;
+    z-index: 1;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+#blockname{
+    color: #5f3206;
+        font-weight: bold;
+        font-size: 2em;
+ 
+}

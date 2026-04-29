@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.title {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #2b2d42, #d9822b); 
+  color: white;
+  margin: 20px auto;
+  max-width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.title h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.title p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+#form {
+  background-color: #edeeee;
+  padding: 40px 30px;
+  width: 380px;
+  margin: 40px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+#form:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+#form input[type="email"],
+#form input[type="password"] {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+#form input[type="email"]:hover,
+#form input[type="password"]:hover,
+#form input[type="email"]:focus,
+#form input[type="password"]:focus {
+  border-color: #cacdcf;
+  box-shadow: 0 0 8px rgba(0, 116, 217, 0.3);
+  outline: none;
+}
+
+#login {
+  text-align: center;
+  padding: 20px 0;color: rgb(146, 108, 108);
+  font-size: 1.1rem;
+  font-weight: 500000;
+  border-radius: 0 0 12px 12px;
+  font-size: 45px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+
+#log {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background: linear-gradient(to right, #bcbce3, #cfc9c2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#log:hover {
+  background: linear-gradient(to right, #1f2133, #180ba3);
+  transform: scale(1.02);
+}
